@@ -1,0 +1,6 @@
+id=boxproxy_autostart
+name=BoxProxy 开机自启修复
+version=1.0.0
+versionCode=1
+author=local
+description=开机后自动调用 BoxProxy 的 boxctl boot 拉起代理服务，修复重启后代理不生效、需要手动打开 App 的问题。
